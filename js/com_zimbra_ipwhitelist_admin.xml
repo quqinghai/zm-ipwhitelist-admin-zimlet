@@ -1,0 +1,4 @@
+<zimlet name="com_zimbra_ipwhitelist_admin" version="1.0.0" label="IP Whitelist Admin" description="Admin Extension to clear IP whitelist for accounts" extension="true">
+    <include>com_zimbra_ipwhitelist_admin.js</include>
+    <disableUIUndeploy>FALSE</disableUIUndeploy>
+</zimlet>
